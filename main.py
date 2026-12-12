@@ -1,6 +1,6 @@
 import os
 
-LINE = "Restart required to install updates. Don't worry — before closing, we carefully saved the number of your tabs: 40. Not the tabs. Just the number. You're welcome."
+LINE = "Restart required to install updates. Good news: we saved your tab count — 40. Bad news: that is all we saved."
 
 print(LINE)
 
